@@ -1,19 +1,19 @@
-### Hola, soy Sebastián Contreras 👋
+### Hola, soy Sebastián Contreras
 
 Estudiante de 5° año de **Ingeniería Civil Informática** en Chile, enfocado en **desarrollo web full-stack**, **ciencia de datos** y **sistemas telemétricos / IoT**.
 
-🌐 **Portafolio y fichas técnicas:** [lazerblazer1.github.io](https://lazerblazer1.github.io/)
+**Portafolio y fichas técnicas:** [lazerblazer1.github.io](https://lazerblazer1.github.io/)
 
 ---
 
-### 🚀 En qué estoy trabajando
-- 🔭 Desarrollando una plataforma web full-stack para emprendedores regionales en mi práctica profesional (**React**, **Django REST Framework** y **PostgreSQL**).
-- 📊 Construyendo modelos predictivos y flujos de análisis estadístico en **Python**.
-- ⚙️ Diseño de arquitecturas con bases de datos relacionales y de series temporales (**InfluxDB**).
+### En qué estoy trabajando
+- Desarrollando una plataforma web full-stack para emprendedores regionales en mi práctica profesional (**React**, **Django REST Framework** y **PostgreSQL**).
+- Construyendo modelos predictivos y flujos de análisis estadístico en **Python**.
+- Diseño de arquitecturas con bases de datos relacionales y de series temporales (**InfluxDB**).
 
 ---
 
-### 🛠️ Stack Tecnológico
+### Stack Tecnológico
 
 **Lenguajes y Frameworks**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -35,13 +35,13 @@ Estudiante de 5° año de **Ingeniería Civil Informática** en Chile, enfocado 
 
 ---
 
-### 📂 Proyectos Destacados
+### Proyectos Destacados
 - **Emprende Maule** *(Full-Stack)* — Marketplace regional con suscripciones por niveles, verificación documental y auditoría de acciones. *(Ficha técnica en [mi portafolio](https://lazerblazer1.github.io/))*
 - **Sistema IoT de Alertas de Heladas** *(Telemetría & Web)* — Monitoreo agrícola en tiempo real y alerta temprana con ingestión de series temporales. *(Ficha técnica en [mi portafolio](https://lazerblazer1.github.io/))*
 - **[Ciencia de Datos y Métodos Numéricos](https://github.com/LazerBlazer1/TrabajosPrograCientifica)** *(Python / Jupyter)* — Implementación de algoritmos numéricos, inferencia estadística y modelos supervisados.
 
 ---
 
-### 📫 Contacto
+### Contacto
 - 🌐 **Web:** [https://lazerblazer1.github.io/](https://lazerblazer1.github.io/)
 - ✉️ **Correo:** tu-correo@ejemplo.com
