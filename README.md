@@ -2,7 +2,7 @@
 
 Estudiante de 5° año de **Ingeniería Civil Informática** en Chile, enfocado en **desarrollo web y móvil full-stack**, **ciencia de datos** y **sistemas telemétricos / IoT**.
 
-🌐 **Portafolio interactivo y fichas técnicas:** [lazerblazer1.github.io](https://lazerblazer1.github.io/)
+**Portafolio interactivo y fichas técnicas:** [lazerblazer1.github.io](https://lazerblazer1.github.io/)
 
 ---
 
