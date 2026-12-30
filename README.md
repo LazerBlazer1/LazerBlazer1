@@ -39,7 +39,7 @@ Estudiante de 5° año de **Ingeniería Civil Informática** en Chile, enfocado 
 - **Emprende Maule** *(Full-Stack)* — Marketplace regional con suscripciones por niveles, verificación documental y auditoría de acciones. *(Ficha técnica en [mi portafolio](https://lazerblazer1.github.io/))*
 - **Sistema IoT de Alertas de Heladas** *(Telemetría & Web)* — Monitoreo agrícola en tiempo real y alerta temprana con ingestión de series temporales. *(Ficha técnica en [mi portafolio](https://lazerblazer1.github.io/))*
 - **[Ciencia de Datos y Métodos Numéricos](https://github.com/LazerBlazer1/TrabajosPrograCientifica)** *(Python / Jupyter)* — Implementación de algoritmos numéricos, inferencia estadística y modelos supervisados.
-- **Otros proyecto se encuentran en el portafolio...
+- **Otros proyecto se encuentran en el portafolio...**
 ---
 
 ### Contacto
