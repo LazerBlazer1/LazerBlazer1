@@ -1,16 +1,47 @@
-## Hi there 👋
+### Hola, soy Sebastián Contreras 👋
 
-<!--
-**LazerBlazer1/LazerBlazer1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de 5° año de **Ingeniería Civil Informática** en Chile, enfocado en **desarrollo web full-stack**, **ciencia de datos** y **sistemas telemétricos / IoT**.
 
-Here are some ideas to get you started:
+🌐 **Portafolio y fichas técnicas:** [lazerblazer1.github.io](https://lazerblazer1.github.io/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 En qué estoy trabajando
+- 🔭 Desarrollando una plataforma web full-stack para emprendedores regionales en mi práctica profesional (**React**, **Django REST Framework** y **PostgreSQL**).
+- 📊 Construyendo modelos predictivos y flujos de análisis estadístico en **Python**.
+- ⚙️ Diseño de arquitecturas con bases de datos relacionales y de series temporales (**InfluxDB**).
+
+---
+
+### 🛠️ Stack Tecnológico
+
+**Lenguajes y Frameworks**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Django](https://img.shields.io/badge/Django_REST-092E20?style=flat&logo=django&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+
+**Ciencia de Datos y Bases de Datos**  
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
+![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=flat&logo=influxdb&logoColor=white)
+
+**Herramientas e Infraestructura**  
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+
+---
+
+### 📂 Proyectos Destacados
+- **Emprende Maule** *(Full-Stack)* — Marketplace regional con suscripciones por niveles, verificación documental y auditoría de acciones. *(Ficha técnica en [mi portafolio](https://lazerblazer1.github.io/))*
+- **Sistema IoT de Alertas de Heladas** *(Telemetría & Web)* — Monitoreo agrícola en tiempo real y alerta temprana con ingestión de series temporales. *(Ficha técnica en [mi portafolio](https://lazerblazer1.github.io/))*
+- **[Ciencia de Datos y Métodos Numéricos](https://github.com/LazerBlazer1/TrabajosPrograCientifica)** *(Python / Jupyter)* — Implementación de algoritmos numéricos, inferencia estadística y modelos supervisados.
+
+---
+
+### 📫 Contacto
+- 🌐 **Web:** [https://lazerblazer1.github.io/](https://lazerblazer1.github.io/)
+- ✉️ **Correo:** tu-correo@ejemplo.com
